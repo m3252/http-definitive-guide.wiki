@@ -164,3 +164,8 @@ CRUD|HTTP verbs|Route
 - 서버로부터 성공/실패 응답 못 받으면 그냥 두세번 호출하면 된다는 것이다. 400 에러 받으면 멈춰야 하지만 500 에러나 네트워크 에러에선 한두번 더 시도해도 된다.
 - GET 응답과 PUT 으압이 payload가 동일한 형식, 내용을 갖게 만드는 것도 중요하다.
 - 멱등성의 구현은 개발자의 몫이다.
+
+
+### RESTful API 설계 가이드
+[구글](https://l.facebook.com/l.php?u=https%3A%2F%2Fcloud.google.com%2Fapis%2Fdesign%3Fhl%3Dko%26fbclid%3DIwAR2MjIku1pRjNAU_1W1oiGC1QV-Pmslg4Kde3P1elXh-bVdVzxKqIPlglfc&h=AT3toj2OjxPX-Ah8-O6QSbIbQ78zgRHaGoxeJYEgYqZNIblEfqjlALWdpv3UzK7zYrWI8P9yORlPRiU59C9JpPfv8nPyaQvAixq1cfL-PHDPg_vonTt1SfIfqLM1ZNTA1wDlBL2Zj5os0lgjlpz6ng)  
+[마소](https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md?fbclid=IwAR0CGYABQG4JKZwGthomVZj02Wj8Ez4iPJ5oR5-ygkVDK4cvYI8beXbfpU0)  

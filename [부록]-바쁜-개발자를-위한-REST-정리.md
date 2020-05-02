@@ -167,5 +167,5 @@ CRUD|HTTP verbs|Route
 
 
 ### RESTful API 설계 가이드
-[구글](https://l.facebook.com/l.php?u=https%3A%2F%2Fcloud.google.com%2Fapis%2Fdesign%3Fhl%3Dko%26fbclid%3DIwAR2MjIku1pRjNAU_1W1oiGC1QV-Pmslg4Kde3P1elXh-bVdVzxKqIPlglfc&h=AT3toj2OjxPX-Ah8-O6QSbIbQ78zgRHaGoxeJYEgYqZNIblEfqjlALWdpv3UzK7zYrWI8P9yORlPRiU59C9JpPfv8nPyaQvAixq1cfL-PHDPg_vonTt1SfIfqLM1ZNTA1wDlBL2Zj5os0lgjlpz6ng)  
-[마소](https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md?fbclid=IwAR0CGYABQG4JKZwGthomVZj02Wj8Ez4iPJ5oR5-ygkVDK4cvYI8beXbfpU0)  
+- [구글 가이드](https://l.facebook.com/l.php?u=https%3A%2F%2Fcloud.google.com%2Fapis%2Fdesign%3Fhl%3Dko%26fbclid%3DIwAR2MjIku1pRjNAU_1W1oiGC1QV-Pmslg4Kde3P1elXh-bVdVzxKqIPlglfc&h=AT3toj2OjxPX-Ah8-O6QSbIbQ78zgRHaGoxeJYEgYqZNIblEfqjlALWdpv3UzK7zYrWI8P9yORlPRiU59C9JpPfv8nPyaQvAixq1cfL-PHDPg_vonTt1SfIfqLM1ZNTA1wDlBL2Zj5os0lgjlpz6ng)  
+- [마이크로소프트 가이드](https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md?fbclid=IwAR0CGYABQG4JKZwGthomVZj02Wj8Ez4iPJ5oR5-ygkVDK4cvYI8beXbfpU0)  
